@@ -1,0 +1,1 @@
+docker container create --name mongo_db --publish 27018:27017 --mount "type=bind,source=D:\Learning\Docker\mongo-data,destination=/data/db" --env MONGO_INITDB_ROOT_USERNAME=yogi MONGO_INITDB_ROOT_PASSWORD=yogi mongo:latest
